@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barangay Gogon Central</title>
+
+<!-- ===== GOOGLE FONT ===== -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== ANIMATED BACKGROUND ===== */
+body {
+  min-height: 100vh;
+  background: linear-gradient(-45deg, #1b5e20, #2e7d32, #004d40, #1de9b6);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #333;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== GLASS CONTAINER ===== */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ===== HEADER ===== */
+header {
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+header p {
+  font-weight: 300;
+  opacity: 0.9;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background: rgba(255,255,255,0.35);
+  color: #004d40;
+}
+
+/* ===== ALERT ===== */
+.alert {
+  background: rgba(198, 40, 40, 0.9);
+  color: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* ===== SECTIONS (GLASS CARD) ===== */
+section {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+section h2 {
+  margin-bottom: 15px;
+  color: #1b5e20;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* ===== SERVICE BOX ===== */
+.service {
+  margin-bottom: 15px;
+  padding: 15px;
+  border-left: 5px solid #2e7d32;
+  background: #f1f8f5;
+  border-radius: 8px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: white;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>Barangay Gogon Central</h1>
+    <p>Information and Awareness Website</p>
+  </header>
+
+  <!-- ===== ALERT ===== -->
+  <div class="alert">
+    ⚠️ Weather Advisory: Heavy rainfall expected. Stay alert and prepared.
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav>
+    <a href="#announcements">Announcements</a>
+    <a href="#events">Events</a>
+    <a href="#services">Services</a>
+    <a href="#emergency">Emergency</a>
+    <a href="#contacts">Contacts</a>
+  </nav>
+
+  <!-- ===== ANNOUNCEMENTS ===== -->
+  <section id="announcements">
+    <h2>📢 Announcements & Advisories</h2>
+    <ul>
+      <li>Barangay Clean-Up Drive – Saturday, 7:00 AM</li>
+      <li>Free Medical Check-Up for Senior Citizens</li>
+      <li>Water Interruption Advisory on July 25</li>
+    </ul>
+  </section>
+
+  <!-- ===== EVENTS ===== -->
+  <section id="events">
+    <h2>📅 Community Events</h2>
+    <ul>
+      <li>Youth Sports Festival</li>
+      <li>Tree Planting Activity</li>
+      <li>Barangay Assembly Meeting</li>
+    </ul>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services">
+    <h2>📄 Barangay Service Guide</h2>
+
+    <div class="service">
+      <strong>Barangay Clearance</strong>
+      <ul>
+        <li>Valid ID</li>
+        <li>Community Tax Certificate</li>
+        <li>Processing Time: Same Day</li>
+      </ul>
+    </div>
+
+    <div class="service">
+      <strong>Certificate of Residency</strong>
+      <ul>
+        <li>Valid ID</li>
+        <li>Proof of Residency</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== EMERGENCY ===== -->
+  <section id="emergency">
+    <h2>🚨 Emergency Alerts & Safety Tips</h2>
+    <ul>
+      <li>Prepare emergency go-bags</li>
+      <li>Avoid flooded areas</li>
+      <li>Follow barangay evacuation advisories</li>
+    </ul>
+  </section>
+
+  <!-- ===== CONTACTS ===== -->
+  <section id="contacts">
+    <h2>☎️ Contact Information</h2>
+    <p><strong>Barangay Hall:</strong> 09XX-XXX-XXXX</p>
+    <p><strong>Email:</strong> gogoncentral@gmail.com</p>
+    <p><strong>Office Hours:</strong> Monday–Friday, 8:00 AM–5:00 PM</p>
+  </section>
+
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  © 2026 Barangay Gogon Central | Academic Project Only
+</footer>
+
+</body>
+</html>
